@@ -1,0 +1,71 @@
+<resources>
+    <string name="app_name">Ceh pustolovcev</string>
+
+    <!-- MainActivity – ustvarjanje junaka -->
+    <string name="naslov_ceh">⚔ Ceh pustolovcev</string>
+    <string name="podnaslov_ceh">Ustvari svojega junaka in se prijavi v ceh.</string>
+    <string name="hint_ime">Ime junaka</string>
+    <string name="btn_pozdravi">Pozdravi</string>
+    <string name="btn_pocisti">Počisti</string>
+    <string name="pozdrav">Pozdravljen, %1$s! Ceh te pričakuje.</string>
+    <string name="napaka_ime">Najprej vpiši ime junaka.</string>
+    <string name="label_razred">Izberi razred:</string>
+    <string name="label_tezavnost">Težavnost pustolovščine:</string>
+    <string name="tezavnost_lahka">Lahka</string>
+    <string name="tezavnost_srednja">Srednja</string>
+    <string name="tezavnost_smrtna">Smrtna</string>
+    <string name="napaka_tezavnost">Izberi težavnost.</string>
+    <string name="label_oprema">Oprema v nahrbtniku:</string>
+    <string name="oprema_mec">Meč</string>
+    <string name="oprema_scit">Ščit</string>
+    <string name="oprema_napoj">Napoj zdravja</string>
+    <string name="oprema_zvitek">Čarobni zvitek</string>
+    <string name="brez_opreme">brez opreme</string>
+    <string name="btn_vstopi">Vstopi v ceh</string>
+    <string name="toast_razred">Izbran razred: %1$s</string>
+    <string name="toast_vstop">Dobrodošel v cehu, %1$s!</string>
+
+    <string-array name="razredi">
+        <item>Bojevnik</item>
+        <item>Čarovnik</item>
+        <item>Lokostrelec</item>
+        <item>Zdravilec</item>
+        <item>Senčni morilec</item>
+    </string-array>
+
+    <!-- TablaNalogActivity – oglasna tabla nalog -->
+    <string name="naslov_tabla">📜 Oglasna tabla nalog</string>
+    <string name="junak_info">%1$s · %2$s · %3$s\nOprema: %4$s</string>
+    <string name="hint_naloga">Nova naloga (npr. Pobij zmaja)</string>
+    <string name="btn_datum">Izberi datum</string>
+    <string name="ni_datuma">Datum ni izbran</string>
+    <string name="datum_format">Rok: %1$02d. %2$02d. %3$d</string>
+    <string name="label_nagrada">Nagrada:</string>
+    <string name="btn_dodaj">Dodaj nalogo</string>
+    <string name="napaka_naloga">Vpiši ime naloge.</string>
+    <string name="napaka_datum">Izberi rok za nalogo.</string>
+    <string name="toast_dodana">Naloga dodana na tablo.</string>
+    <string name="toast_opravljena">Naloga »%1$s« je opravljena! ✨</string>
+    <string name="toast_odprta">Naloga »%1$s« je spet odprta.</string>
+    <string name="toast_izbrisana">Naloga »%1$s« je odstranjena.</string>
+    <string name="btn_opomnik">Opomnik</string>
+    <string name="btn_nazaj">Nazaj</string>
+    <string name="prazna_tabla">Tabla je prazna. Ni nalog za opomnik.</string>
+    <string name="stanje_odprta">Odprta</string>
+    <string name="stanje_opravljena">✔ Opravljena</string>
+    <string name="namig_tabla">Dotik = opravljeno · dolg pritisk = odstrani</string>
+
+    <string-array name="nagrade">
+        <item>100 zlatnikov</item>
+        <item>Izkušnje (XP)</item>
+        <item>Redek artefakt</item>
+        <item>Zmajevo jajce</item>
+    </string-array>
+
+    <!-- Notifications -->
+    <string name="kanal_ime">Opomniki nalog</string>
+    <string name="kanal_opis">Obvestila o odprtih nalogah v cehu</string>
+    <string name="obvestilo_naslov">Ceh te kliče, %1$s!</string>
+    <string name="obvestilo_besedilo">Naslednja naloga: %1$s</string>
+    <string name="dovoljenje_zavrnjeno">Brez dovoljenja ne morem poslati opomnika.</string>
+</resources>

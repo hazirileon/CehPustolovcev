@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="ozadje">#FF0E0B14</color>
+    <color name="kartica">#FF1C1726</color>
+    <color name="obroba">#FF3A2F4D</color>
+    <color name="zlata">#FFE8B851</color>
+    <color name="vijolicna">#FF9B6BFF</color>
+    <color name="besedilo">#FFEDE6F7</color>
+    <color name="besedilo_sivo">#FFA79DB8</color>
+    <color name="zelena">#FF57F58B</color>
+</resources>

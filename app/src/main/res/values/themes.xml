@@ -1,0 +1,14 @@
+<resources>
+    <style name="Theme.CehPustolovcev" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/zlata</item>
+        <item name="colorOnPrimary">@color/ozadje</item>
+        <item name="colorSecondary">@color/vijolicna</item>
+        <item name="colorAccent">@color/zlata</item>
+        <item name="android:colorBackground">@color/ozadje</item>
+        <item name="android:windowBackground">@color/ozadje</item>
+        <item name="android:textColorPrimary">@color/besedilo</item>
+        <item name="android:textColorSecondary">@color/besedilo_sivo</item>
+        <item name="android:statusBarColor">@color/ozadje</item>
+        <item name="android:navigationBarColor">@color/ozadje</item>
+    </style>
+</resources>
